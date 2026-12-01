@@ -45,6 +45,12 @@ els.setSiren(2); // 0 = off
 
 See the [SDK's README](https://github.com/JustinRijsdijk/MISS-ELS-UI/tree/main/packages/theme-sdk) for everything it does, and [docs/themes.md](https://github.com/JustinRijsdijk/MISS-ELS-UI/blob/main/docs/themes.md) for how themes work.
 
+## Documentation
+
+- [Making your theme](docs/making-your-theme.md): the files, the state, the actions, and the rules a theme follows
+- [Using your theme in game](docs/in-game.md): building, installing on a server, updating the SDK and sharing your theme
+- [Theme SDK reference](https://github.com/JustinRijsdijk/MISS-ELS-UI/blob/main/docs/theme-sdk.md) and [MISS-ELS-UI's theme docs](https://github.com/JustinRijsdijk/MISS-ELS-UI/blob/main/docs/themes.md)
+
 ## License
 
 MIT
